@@ -1,0 +1,55 @@
+{
+  "SyncDir": "C:\\Users\\me\\OneDrive\\ClaudeGuard",
+  "DryRun": false,
+  "LoopMaxMin": 110,
+  "Remote": {
+    "Token": ""
+  },
+  "Desktop": {
+    "Enabled": true,
+    "UpdateSuspectRegex": "beforeQuitForUpdate|going down for update|quitAndInstall|update-downloaded|Relaunch to apply|Restart to update",
+    "CleanQuitRegex": "",
+    "InferManualQuit": false,
+    "UpdateGraceMin": 20,
+    "UpdateMaxWaitMin": 45,
+    "StartupGraceSec": 90,
+    "HungSec": 120,
+    "OutdatedGraceHours": 12,
+    "InstallerArgs": [],
+    "UseWinget": false,
+    "Services": ["CoworkVMService"],
+    "UseRestartManager": true,
+    "MaxIdleWaitMin": 10
+  },
+  "DeepRepair": {
+    "Armed": true,
+    "CooldownMin": 60,
+    "BackupKeep": 3,
+    "MinFreeGB": 5,
+    "ResetAppData": false
+  },
+  "Rc": {
+    "Enabled": true,
+    "CliPath": "",
+    "ProjectsRoot": "C:\\Users\\me\\ClaudeProjects",
+    "DefaultPermissionMode": "bypassPermissions",
+    "Servers": [
+      { "Name": "main", "Dir": "C:\\Users\\me\\ClaudeProjects" }
+    ],
+    "ExtraArgs": ["--verbose"],
+    "LaunchMode": "auto",
+    "StaleMin": 30,
+    "MaxRestartsPerHour": 6,
+    "AuthCheckEveryMin": 60,
+    "DeadRegex": "Reconnect exhausted|Permanent close code|not reconnecting|could not reach the Remote Control server for about",
+    "OkRegex": "",
+    "E2E": {
+      "Enabled": true,
+      "EveryMin": 360,
+      "WaitSec": 240,
+      "SessionId": ""
+    },
+    "MaxProjects": 5,
+    "NewProjGitInit": true
+  }
+}
